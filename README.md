@@ -35,8 +35,8 @@ The goal is to build accurate predictive models by combining:
 * Energy consumption time series (hourly or sub-hourly)
 * Weather-related features:
 
-  * Temperature 🌡️
-  * Solar irradiation ☀️
+  * Temperature 
+  * Solar irradiation 
 
 ---
 
